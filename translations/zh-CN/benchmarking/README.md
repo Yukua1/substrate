@@ -1,0 +1,1 @@
+移至 [docs/guides/benchmarking.md](../docs/guides/benchmarking.md)。

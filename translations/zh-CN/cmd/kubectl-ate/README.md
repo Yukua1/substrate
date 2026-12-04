@@ -1,0 +1,1 @@
+移至 [docs/reference/kubectl-ate.md](../../docs/reference/kubectl-ate.md)。
